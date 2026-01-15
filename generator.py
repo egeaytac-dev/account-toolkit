@@ -1,3 +1,4 @@
+# Gmail dot variant generator - creates all possible dot combinations
 import hashlib
 
 def parse_email(email):
