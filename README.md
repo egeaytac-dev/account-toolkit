@@ -2,8 +2,6 @@
 
 A desktop application for generating Gmail dot variants and random user data for testing.
 
-![App Screenshot](screenshot.png)
-
 ## Features
 
 ### 📧 Mail Dot Generator
