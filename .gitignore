@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller
+*.spec
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+ui_kit/
+
+# Release builds (in root)
+*.exe
+_internal/
+*.zip
+*.rar
+
+# User data (generated at runtime)
+data/
