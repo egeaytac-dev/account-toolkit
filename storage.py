@@ -1,3 +1,4 @@
+# JSON storage handler - save/load emails, users, settings
 import json
 import os
 import sys
